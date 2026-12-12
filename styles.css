@@ -1,0 +1,97 @@
+yt-sheet-view-model:has(.ytps-search-wrap) {
+  max-height: min(440px, 75vh) !important;
+}
+
+.ytps-search-wrap {
+  padding: 4px 16px 10px 16px;
+  box-sizing: border-box;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.ytps-input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.ytps-search-icon {
+  position: absolute;
+  left: 10px;
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+  color: var(--yt-spec-text-secondary, #aaaaaa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ytps-input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 34px;
+  padding: 0 30px 0 32px;
+  border-radius: 8px;
+  border: 1px solid var(--yt-spec-10-percent-layer, rgba(255, 255, 255, 0.16));
+  background: var(--yt-spec-badge-chip-background, rgba(255, 255, 255, 0.08));
+  color: var(--yt-spec-text-primary, #f1f1f1);
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ytps-input::placeholder {
+  color: var(--yt-spec-text-secondary, #aaaaaa);
+}
+
+.ytps-input:focus {
+  border-color: var(--yt-spec-call-to-action, #3ea6ff);
+  background: var(--yt-spec-general-background-a, rgba(0, 0, 0, 0.25));
+}
+
+.ytps-clear-btn {
+  position: absolute;
+  right: 6px;
+  width: 22px;
+  height: 22px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--yt-spec-text-secondary, #aaaaaa);
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  line-height: 1;
+  padding: 0;
+}
+
+.ytps-clear-btn:hover {
+  background: var(--yt-spec-10-percent-layer, rgba(255, 255, 255, 0.12));
+  color: var(--yt-spec-text-primary, #f1f1f1);
+}
+
+.ytps-clear-btn.ytps-visible {
+  display: flex;
+}
+
+.ytps-empty {
+  display: none;
+  padding: 16px;
+  text-align: center;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 13px;
+  color: var(--yt-spec-text-secondary, #aaaaaa);
+}
+
+.ytps-empty.ytps-visible {
+  display: block;
+}
+
+toggleable-list-item-view-model.ytps-hidden {
+  display: none !important;
+}
