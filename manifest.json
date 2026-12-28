@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "YouTube Playlist Search",
-  "version": "1.0.0",
-  "description": "Agrega un buscador al menú 'Guardar en...' de YouTube para filtrar tus playlists al escribir.",
+  "version": "1.1.0",
+  "description": "Agrega un buscador al menú 'Guardar en...' y a la página de playlists de YouTube para filtrar tus listas al escribir.",
   "content_scripts": [
     {
       "matches": [

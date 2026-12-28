@@ -92,6 +92,19 @@ yt-sheet-view-model:has(.ytps-search-wrap) {
   display: block;
 }
 
-toggleable-list-item-view-model.ytps-hidden {
+toggleable-list-item-view-model.ytps-hidden,
+yt-lockup-view-model.ytps-hidden,
+ytd-grid-playlist-renderer.ytps-hidden,
+ytd-rich-item-renderer.ytps-hidden {
   display: none !important;
+}
+
+.ytps-page-search {
+  max-width: 420px;
+  padding: 12px 24px 8px 24px;
+}
+
+.ytps-page-search .ytps-empty {
+  padding: 12px 0 0 0;
+  text-align: left;
 }
